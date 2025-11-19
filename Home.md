@@ -1,4 +1,4 @@
-<img width="640" height="360" alt="Cropped image in 16:9 ratio" src="https://i.imgur.com/vHqB3qf.png">
+<img width="640" height="360" alt="Cropped image in 16:9 ratio" src="https://github.com/user-attachments/assets/dfa48718-2665-4913-99a1-010946172b1">
 ---
 
 ### **日本語版 (Japanese Version)**
