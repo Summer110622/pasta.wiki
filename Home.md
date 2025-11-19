@@ -1,4 +1,6 @@
-<img width="640" height="360" alt="Cropped image in 16:9 ratio" src="https://github.com/user-attachments/assets/dfa48718-2665-4913-99a1-010946172b1">
+
+<img width="640" height="550" alt="image" src="https://github.com/user-attachments/assets/7ee35155-de0d-4c51-a393-0a4da5e0dd1c" />
+
 ---
 
 ### **日本語版 (Japanese Version)**
