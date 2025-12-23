@@ -1,5 +1,19 @@
 <img width="640" height="360" alt="image" src="https://github.com/user-attachments/assets/7ee35155-de0d-4c51-a393-0a4da5e0dd1c" />
 
+# Folia Phantom 👻
+
+Welcome to the **Folia Phantom** Wiki. This tool is a high-performance bytecode transformer designed to bridge the gap between legacy Bukkit plugins and [Folia](https://github.com/PaperMC/Folia).
+
+---
+
+## 🧭 Documentation Navigation
+
+- **[🏠 Home](Home)** - Overview and AI Co-development message.
+- **[🚀 Getting Started](Getting-Started)** - How to download, install, and run Folia Phantom.
+- **[🖥️ Dashboard UI](Dashboard-UI)** - Guide to the modern professional desktop interface.
+- **[⚙️ How It Works](How-it-works)** - Deep dive into bytecode transformation and the Folia bridge.
+- **[📄 MARV License](MARV-License)** - Understanding the license terms.
+
 ---
 
 ### **日本語版 (Japanese Version)**
@@ -25,10 +39,6 @@
 
 AIは、あなたの頭の中にある素晴らしいコンセプトを形にするための「魔法の道具」のようなものです。大切なのは、何を創りたいかという情熱です。
 
-### 結論
-
-AIとの共同開発は、これからのものづくりのスタンダードになります。皆さんもぜひ、自分のアイデアをAIと共に形にしてみてください。
-
 ---
 
 ### **English Version**
@@ -53,7 +63,3 @@ The AI took the ideas we envisioned and translated them into tangible forms—co
 The most important message we want to share through this project is this: We are in an era where anyone can be a creator. You don't need to be a technical expert. If you have an idea, you have the power to build it.
 
 Think of AI as a powerful tool that can turn the incredible concepts in your mind into reality. What truly matters is your passion and the vision for what you want to create.
-
-### Conclusion
-
-Co-development with AI is set to become the new standard in creation. We encourage you to take your own ideas and, with the help of AI, bring them to life.
