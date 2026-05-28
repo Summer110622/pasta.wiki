@@ -1,16 +1,43 @@
-# 📄 MARV License
+# 📄 MARV License v1.0.0
 
-Folia Phantom is released under the **MARV License**.
+Folia Phantom (as part of the pasta project) is released under the **MARV License v1.0.0**.
 
-## ⚖️ Summary of Terms
+## ✅ Permitted
 
-- **Non-Commercial Use**: You are free to use, modify, and distribute the software for non-commercial purposes only.
-- **Copyright Attribution**: All derivative works are owned by the Marv administration team. You must retain all copyright notices.
-- **Open Source Contribution**: If you modify the software and use it publicly, you are encouraged (and in some cases required by the full license) to contribute those changes back via a Pull Request.
-- **Prohibited Activities**: Sale of the software, removal of credits, or providing the software to "Adversarial Projects" (as defined in the license) is strictly prohibited.
+- Non-commercial use
+- Private and public server usage
+- Modification
+- Non-commercial redistribution
 
-## 📜 Full License Text
-For the full legal terms and conditions, please refer to the `LICENSE` file in the main repository.
+## ❌ Prohibited
+
+- Commercial use
+- Paid distribution
+- Credit removal
+- Providing to adversarial projects
+- Redistribution under a different license
+
+## ℹ️ Credit Requirement
+
+Derived works must display:
+```
+This service uses software provided by Marv (marvgame.com)
+```
+
+## ℹ️ Contribution Requirement
+
+If you publicly distribute a modified version, you must submit a Pull Request to the official GitHub repository within **7 days**, and simultaneously email `marvsystem@gmail.com`.
+
+## ⚖️ Disclaimer
+
+```
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.
+EXCEPT WHERE PROHIBITED BY LAW, THE LICENSOR SHALL NOT BE LIABLE
+FOR ANY DAMAGES ARISING FROM USE OR INABILITY TO USE THE SOFTWARE.
+```
 
 ---
-[🏠 Back to Home](Home)
+
+**Copyright © 2025 Marv. All rights reserved.**
+
+[🏠 Home](Home)

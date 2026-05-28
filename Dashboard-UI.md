@@ -1,40 +1,57 @@
 # 🖥️ Dashboard UI
 
-Folia Phantom features a professional, modern dashboard designed for high efficiency.
+Folia Phantom GUI is a modern **JavaFX** desktop application with a glassmorphism dark theme.
 
-## 🎨 Design Philosophy
-The UI uses a **Glassmorphism** aesthetic with a dark cobalt theme, providing a premium feel while maintaining high readability.
+## 🧭 Layout
 
-## 🧭 Layout Breakdown
+```
+┌─────────────────────────────────────────────────────────────┐
+│ [Folia Phantom 👻]                             [─] [✕]     │ ← Custom title bar
+├────────────┬────────────────────────────────────────────────┤
+│            │  Welcome to Folia Phantom                       │
+│  PLUGINS   │  Professional bytecode transformer...           │
+│  TO PATCH  │  ┌──────────────────────────────────────────┐   │
+│            │  │ Configuration                             │   │
+│ [File1.jar]│  │ [☐ Verbose logging] [Output Dir]         │   │
+│ [File2.jar]│  └──────────────────────────────────────────┘   │
+│            │  ┌──────────────────────────────────────────┐   │
+│ [+ Add]    │  │ Process Task                             │   │
+│ [Clear]    │  │ ████████████████░░░░ 75%                  │   │
+│            │  │ Processing 3/4...                        │   │
+│            │  └──────────────────────────────────────────┘   │
+│            │  [EXECUTE PATCH] [Open Results] 3 files         │
+│            │  ┌──────────────────────────────────────────┐   │
+│            │  │ CONSOLE                                  │   │
+│            │  │ [12:34:56] [INFO] Starting...             │   │
+│            └──────────────────────────────────────────────┘   │
+└──────────────────────────────────────────────────────────────┘
+```
 
-### 1. Sidebar (Left)
-- **Plugin List**: Displays all JAR files queued for patching.
-- **File Info**: Shows file name and size.
-- **Actions**: Add more files via button or Drag & Drop, or clear the list.
+## 🎨 Theme Colors
 
-### 2. Main Dashboard (Right)
-- **Header**: Status overview.
-- **Configuration Card**:
-  - **Verbose Logging**: Toggle detailed bytecode transformation logs.
-  - **Change Output Folder**: Customize where patched plugins are saved.
-- **Process Card**:
-  - **Progress Bar**: Real-time visual tracking of the patching progress.
-  - **Task Label**: Shows which file is currently being processed.
+| Token | Color | Usage |
+|-------|-------|-------|
+| `#0f172a` | Slate 900 | Main background |
+| `#020617` | Slate 950 | Sidebar, console |
+| `#1e293b` | Slate 800 | Cards, title bar |
+| `#3b82f6` | Blue 500 | Accent, primary button |
+| `#10b981` | Emerald 500 | Console text, success |
 
-### 3. Execution Bar
-- **EXECUTE PATCH**: The primary action button.
-- **Open Results**: Appears automatically after completion for instant folder access.
-- **Selection Stats**: Live count of files ready for processing.
+## 🖱️ Usage
 
-### 4. Console Area (Bottom)
-- Integrated terminal-style log output.
-- Color-coded messages:
-  - `[INFO]` (Blue)
-  - `[SUCCESS]` (Green)
-  - `[ERROR]` (Red)
+1. **Add JARs**: Drag & drop anywhere, or click [+ Add]
+2. **Output**: Default = same folder as JAR; can be changed
+3. **Verbose logging**: Check box for detailed patcher logs
+4. **EXECUTE PATCH**: Processes all JARs with 4 parallel threads
+5. **Open Results**: Opens output folder in file explorer
 
-## 🖱️ Drag & Drop Support
-You can drag `.jar` files from your computer anywhere into the application window (specifically the sidebar list) to automatically add them to the queue.
+## 🪟 Console
+
+Real-time monospace log output with timestamps:
+- `[INFO]` — Blue
+- `[SUCCESS]` — Green (`#10b981`)
+- `[ERROR]` — Red
 
 ---
-[🏠 Back to Home](Home)
+
+[🏠 Home](Home)
