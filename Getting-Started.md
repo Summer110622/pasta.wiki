@@ -1,62 +1,86 @@
-# 🚀 Getting Started
+# Getting Started
 
-## 📥 Prerequisites
+[English](English.md) · [Architecture](Architecture.md) · [日本語版](はじめに.md)
 
-- **Java 17+** (runtime & patched plugins)
-- **Maven 3.8+** (optional, for building from source)
+Choose the workflow that matches your use case.
 
-## ⚙️ Installation
+## Browser
 
-Download from [Releases](https://github.com/MARVserver/pasta/releases):
+1. Open the deployed pasta web app.
+2. Drop one or more plugin JARs into the patch area or use the file picker.
+3. Review files that are ready or skipped.
+4. Run the patch operation.
+5. Download the generated `patched-*.jar` files.
+6. For batches, download `pasta-report.csv` when needed.
 
-| Artifact | Description |
-|----------|-------------|
-| `Folia-Phantom-CLI-2.0.0.jar` | Command-line tool |
-| `folia-phantom-gui-2.0.0.jar` | JavaFX desktop GUI |
-| `folia-phantom-plugin-2.0.0.jar` | Server-side plugin |
+The browser path is designed to process plugin JARs locally on the user's device.
 
-## 💻 CLI Usage
+## GitHub Actions
 
-```bash
-# Patch a single JAR
-java -jar Folia-Phantom-CLI-2.0.0.jar path/to/plugin.jar
+```yaml
+- name: Patch for Folia
+  id: pasta
+  uses: MARVserver/pasta@develop
+  with:
+    input: target/my-plugin.jar
+    output: build/pasta
 
-# Patch all JARs in a directory
-java -jar Folia-Phantom-CLI-2.0.0.jar path/to/jars/
-
-# Interactive mode (no arguments)
-java -jar Folia-Phantom-CLI-2.0.0.jar
+- name: Upload patched artifact
+  uses: actions/upload-artifact@v4
+  with:
+    name: my-plugin-folia
+    path: ${{ steps.pasta.outputs.output_directory }}/patched-my-plugin.jar
 ```
 
-Output: `./patched-plugins/patched-<filename>.jar`
+For production CI, prefer a release tag or immutable commit SHA when an appropriate release is available.
 
-## 🖥️ GUI Usage
+## CLI
 
-1. `java -jar folia-phantom-gui-2.0.0.jar`
-2. **Drag & drop** JARs into the sidebar
-3. Configure output directory (optional)
-4. Click **EXECUTE PATCH**
-5. Click **Open Results** to access patched plugins
+Patch one JAR:
 
-## 🔌 Plugin Usage
+```bash
+java -jar Folia-Phantom-CLI-2.0.0.jar path/to/plugin.jar
+```
 
-1. Place `folia-phantom-plugin-2.0.0.jar` in Folia's `plugins/` folder
-2. Create a queue folder: `plugins/folia-patch-queue/`
-3. Drop JARs into the queue folder — auto-patch happens every 5 seconds
-4. Commands:
-   - `/foliapatch <plugin>` — patch a specific plugin
-   - `/foliapatch list` — list patchable plugins
-   - `/foliapatch status` — show statistics
-   - `/foliapatch reload` — reload config
+Patch a directory:
 
-## 🔨 Build from Source
+```bash
+java -jar Folia-Phantom-CLI-2.0.0.jar path/to/jars/
+```
+
+Choose an output directory:
+
+```bash
+java -jar Folia-Phantom-CLI-2.0.0.jar --output ./converted path/to/plugin.jar
+```
+
+Show help:
+
+```bash
+java -jar Folia-Phantom-CLI-2.0.0.jar --help
+```
+
+The default output directory is `patched-plugins/`.
+
+## Build from source
+
+Requirements:
+
+- JDK 21+
+- Maven 3.8+
 
 ```bash
 git clone https://github.com/MARVserver/pasta.git
 cd pasta/folia-phantom
+mvn clean verify
+```
+
+For release-style packages:
+
+```bash
 mvn clean package
 ```
 
----
+## Verify before production
 
-[🏠 Home](Home)
+Exercise scheduler behavior, entity operations, world/block mutations, and plugin-specific shared state on a staging Folia server before deployment.
